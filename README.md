@@ -26,7 +26,6 @@ A simple Django web application with **user authentication** (Register, Login, L
 ### Register Page
 ![Register Page](screenshots/register.png)
 
-
 ## ⚙️ Setup Instructions
 
 1. **Clone the Repository**

@@ -15,6 +15,18 @@ A simple Django web application with **user authentication** (Register, Login, L
 - Bootstrap 5
 - SQLite
 
+## 📸 Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Register Page
+![Register Page](screenshots/register.png)
+
+
 ## ⚙️ Setup Instructions
 
 1. **Clone the Repository**
